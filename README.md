@@ -1,6 +1,6 @@
 # Hi there, I'm Murat Güner! 👋
 
-I am a **Software Engineering Student** at **Adana Alparslan Turkes Science and Technology University**, passionate about building efficient software solutions. I focus on **Full-Stack Web Development** (.NET Core) and **Mobile Application Development** (Flutter).
+I am a **Software Engineer, passionate about building efficient software solutions. I focus on **Full-Stack Web Development** (.NET Core) and **Mobile Application Development** (Flutter).
 
 I enjoy turning complex problems into scalable real-world projects. 🚀
 
